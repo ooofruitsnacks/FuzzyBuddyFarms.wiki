@@ -2,7 +2,7 @@
 
 ## ADDED FEATURES:
 
-_Home Customization:_
+Home Customization:
 
 -Added interior customization framework
 
@@ -26,19 +26,19 @@ Home Customization Interior/Exterior
 
 ### ADDED FEATURES:
 
-_ Home Customization:_
+Home Customization:
 
 -Added exterior color selection
 
 -Added home customization menu
 
-_ Bee Sanctuary:_
+Bee Sanctuary:
 
 -Added more interior space to the bee sanctuary
 
 ## FIXED BUGS:
 
-_Bee Sanctuary:_
+Bee Sanctuary:
 
 -Flight path for bee's updated. 
 
@@ -50,7 +50,7 @@ Odin Dev-2026-07 compiler error resolved with latest Odin update
 
 ## KNOWN ISSUES:
 
-_Font Issues:_
+Font Issues:
 
 -Random menu font issues, pricing issues in Market menu.
 
