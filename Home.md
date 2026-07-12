@@ -1,7 +1,5 @@
 # Welcome to the FuzzyBuddyFarms wiki!
 
-## Introduction
-
 Written in Odin for Linux and MacOS (sorry windows users i'm working on it). 
 
 Created entirely by me as a passion project. Yes I know the graphics are bad, I'm only one person. The whole idea of this videogame started when I was talking to my friend Chase at work about starting a real bee farm, then I thought a video game about bee farms would be pretty fun and unique. There really isn't an end goal with the game, just having fun.
