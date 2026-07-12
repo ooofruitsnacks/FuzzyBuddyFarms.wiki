@@ -1,3 +1,33 @@
+# V.0.44
+
+## ADDED FEATURES:
+
+Added trophy art for animals and fish
+
+## FIXED BUGS:
+
+Fixed menu pricing bugs inside the "Seeds & Gear" page at the market.
+
+## KNOWN ISSUES:
+
+Message displays location "1 Honeyville Rd" or "900" when the "E" button is toggled in main world
+
+Message error in menu/talking to NPC
+
+-For example: When the player selects one menu item, the game message returns back the next available option in the menu list instead of a confirmation or deny message.
+
+Building Interior: font too small and hard to read with colors
+
+Center Fountain has no collision boundaries
+
+Bank Exterior: overlapping issues with pillars and bank door
+
+## FURTHER FOCUSES:
+
+Adding PNG support for players to import images and display
+
+***
+
 # V.0.43
 
 ## ADDED FEATURES:
