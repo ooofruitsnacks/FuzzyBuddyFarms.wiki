@@ -1,10 +1,11 @@
 # The Lore
 
-The bee's are dying and they need saving fast! The town of Honeyville are deeply worried and have plenty of unused land just outside of the Town Center. You decide to sell of all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you're eager to get started with your bee farm. You name this bee farm "Fuzzy Buddy Farms". There are some celebrities walking around town, keep your eyes out and make sure to talk to them. Some of them might even unlock easter eggs ;) 
+The bee's are dying and they need saving fast! The town of Honeyville are deeply worried and have plenty of unused land just outside of the Town Center. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you're eager to get started with your bee farm. You name this bee farm "Fuzzy Buddy Farms". Along your journey, make sure to look out for unusual characters or items... some of them might even unlock easter eggs ;) 
 
-Not everyone in Honeyville is nice however, watch out for Dale. Dale is sneaky and always up to something. 
+Not everyone in Honeyville is nice however, you can find these warnings hidden around the town of Honeyville. Dale is sneaky and always up to something so make sure to keep a close eye on him. 
 
 # The Characters
+
 Earl
 
 Dolly
@@ -58,4 +59,14 @@ LeeAnal Messy
 
 # Easter Eggs
 
-Figure it out yourseelf ;) a good place to start is checking the 'key binds' for a hint
+## Bill's Painting
+
+Have you wondered what "Bill's Painting" is? Are you now wondering "Who tf is Bill?"
+
+<img width="340" height="211" alt="Screenshot 2026-07-13 at 2 27 51 PM" src="https://github.com/user-attachments/assets/69a745c5-152d-4942-be7f-8ddc959a0296" />
+
+Bill is my uncle, sadly he passed away a few years ago and this is one of the few things I have from him. My uncle Bill was a creative person. He loved to skateboard and he loved painting. His profession was painting homes and he loved to paint personal projects like this one above. He gave this painting to me many years ago and I've always had it up in my room as decoration and I thought it would only be fitting to feature his painting in the video game as an easter egg. He never named this piece, and I've never put much thought into a name for it but the simplicity of "Bill's Painting" is very fitting. You don't have to display his painting in your saved game but you can if you want. I just wanted to leave a short story for those few who stumble upon this section. 
+
+<img width="400" height="200" alt="IMG_2413" src="https://github.com/user-attachments/assets/5bc394b7-d114-4617-a13b-e3564c125f63" />
+
+Figure out the other easter egg's yourself ;) a good place to start is checking the 'key binds' for a hint
