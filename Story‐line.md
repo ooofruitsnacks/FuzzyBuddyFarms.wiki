@@ -1,8 +1,6 @@
 # The Lore
 
-The bee's are dying and they need saving fast! The town of Honeyville are deeply worried and have plenty of unused land just outside of the Town Center. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you're eager to get started with your bee farm. You name this bee farm "Fuzzy Buddy Farms". Along your journey, make sure to look out for unusual characters or items... some of them might even unlock easter eggs ;) 
-
-Not everyone in Honeyville is nice however, you can find these warnings hidden around the town of Honeyville. Dale is sneaky and always up to something so make sure to keep a close eye on him. 
+The bee's are dying and they need saving fast! The town of Honeyville are deeply worried and have plenty of unused land just outside of the Town Center. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you decide to become the ultimate bee farmer to save all the bees. You buy a small plot of land close to the Town Center and name it "Fuzzy Buddy Farms". You work long days and even long nights, there's no rest but there's a great reward in bee keeping.Along your journey, make sure to look out for unusual characters or items... some of them might even unlock easter eggs ;) Not everyone in Honeyville is nice however, you can find these warnings hidden around the town of Honeyville.
 
 # The Characters
 
