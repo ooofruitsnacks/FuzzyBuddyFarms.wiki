@@ -1,3 +1,62 @@
+# V.0.47
+
+## ADDED FEATURES:
+
+Fishing Minigame
+
+## FIXED BUGS:
+
+## KNOWN ISSUES:
+
+bugs from v.0.44
+
+## FURTHER FOCUSES:
+
+bug fixes
+
+***
+
+# V.0.46
+
+## ADDED FEATURES:
+
+Added zoom toggle with "Z" button
+
+## FIXED BUGS:
+
+## KNOWN ISSUES:
+
+working on bugs from v.0.44
+
+## FURTHER FOCUSES:
+
+Bug fixes
+
+Fishing Minigame
+***
+
+# V.0.45
+
+## ADDED FEATURES:
+
+Added PNG support for images / PNG codec
+
+## FIXED BUGS:
+
+## KNOWN ISSUES:
+
+Working on bugs from v.0.44
+
+## FURTHER FOCUSES:
+
+Bug fixes
+
+Fishing Minigame
+
+Zoom feature
+
+***
+
 # V.0.44
 
 ## ADDED FEATURES:
