@@ -2,7 +2,7 @@
 
 ## ADDED FEATURES:
 
-Animal Buddies:
+Animal Buddies: Player can now purchase and select what animal to walk around with.
 
 Animal Buddies selection menu added
 
@@ -21,16 +21,23 @@ Animal Buddies selection menu added
 
 Message displays location "1 Honeyville Rd" or "900" when the "E" button is toggled in main world
 
-Message error in menu/talking to NPC
-
--For example: When the player selects one menu item, the game message returns back the next available option in the menu list instead of a confirmation or deny message.
+Message string error in menu/talking to NPC
 
 ## KNOWN ISSUES:
 
 Remaining v.0.44 bugs 
 
+Building Interior: font too small and hard to read with colors
+
+Center Fountain has no collision boundaries
+
+Bank Exterior: overlapping issues with pillars and bank door
+
+
 
 ## FURTHER FOCUSES:
+
+Remaining v.0.44 bugs 
 
 Building Interior: font too small and hard to read with colors
 
