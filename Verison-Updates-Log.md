@@ -1,3 +1,25 @@
+# V.0.48
+
+## ADDED FEATURES:
+
+Fuzzy Buddy Factory:
+Updated interior design of Fuzzy Buddy Factory
+Tweaked factory game mechanics
+
+## FIXED BUGS:
+
+## KNOWN ISSUES:
+
+v.0.44 bugs
+
+## FURTHER FOCUSES:
+
+Bug fixes
+
+Animal buddies for player
+
+***
+
 # V.0.47
 
 ## ADDED FEATURES:
