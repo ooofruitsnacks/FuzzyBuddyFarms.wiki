@@ -1,3 +1,45 @@
+# V.0.49
+
+## ADDED FEATURES:
+
+Animal Buddies:
+
+Animal Buddies selection menu added
+
+-4 new animals added
+
+--Dog
+
+--Cat
+
+--Fish
+
+--Golden Rock
+
+
+## FIXED BUGS:
+
+Message displays location "1 Honeyville Rd" or "900" when the "E" button is toggled in main world
+
+Message error in menu/talking to NPC
+
+-For example: When the player selects one menu item, the game message returns back the next available option in the menu list instead of a confirmation or deny message.
+
+## KNOWN ISSUES:
+
+Remaining v.0.44 bugs 
+
+
+## FURTHER FOCUSES:
+
+Building Interior: font too small and hard to read with colors
+
+Center Fountain has no collision boundaries
+
+Bank Exterior: overlapping issues with pillars and bank door
+
+***
+
 # V.0.48
 
 ## ADDED FEATURES:
