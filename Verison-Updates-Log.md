@@ -1,3 +1,29 @@
+# V.0.50
+
+## ADDED FEATURES:
+
+Updated bank exterior design
+
+## FIXED BUGS:
+
+Added collision boundaries to fountain
+
+Changed medium land plot bee box limit down to 5
+
+Changed zoom toggle from 1.5 to 2.0
+
+## KNOWN ISSUES:
+
+Building interior font too small and hard to read with colors
+
+## FURTHER FOCUSES:
+
+factory upgrades
+
+building interior font
+
+***
+
 # V.0.49
 
 ## ADDED FEATURES:
