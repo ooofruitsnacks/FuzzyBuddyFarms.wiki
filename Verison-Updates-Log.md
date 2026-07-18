@@ -1,3 +1,33 @@
+# V.0.51
+
+## ADDED FEATURES:
+
+Moved land plots from dirt paths
+
+Moved dealership down
+
+Moved race track to the left 
+
+## FIXED BUGS:
+
+Land plot decoration bug after adding new features now fixed. Flowers, Trees, and Bee Boxes didn't move to new land plot locations
+
+Fixed save/load game bug with land plots not updating across version updates properly
+
+## KNOWN ISSUES:
+
+Building interior font too small and hard to read with colors
+
+## FURTHER FOCUSES:
+
+Bee Sanctuary Interior: Randomize bug speeds
+
+Building (all) interior font too small and hard to read with colors
+
+Factory upgrades
+
+***
+
 # V.0.50
 
 ## ADDED FEATURES:
