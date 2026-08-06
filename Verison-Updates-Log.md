@@ -1,3 +1,15 @@
+# V.0.52
+
+## FIXED BUGS:
+
+
+## KNOWN ISSUES:
+
+
+## FURTHER FOCUSES:
+
+***
+
 # V.0.51
 
 ## ADDED FEATURES:
