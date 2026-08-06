@@ -329,7 +329,9 @@ Racing Mini game
 
 # V.0.0-V.0.41
 
-### ADDED FEATURES: early demo version's and I didn't think to record anything lol. lots and lots of changes tho I promise.
+### ADDED FEATURES: 
+
+early demo version's and I didn't think to record anything lol. lots and lots of changes tho I promise.
 
 ## FIXED BUGS:
 
