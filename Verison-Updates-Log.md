@@ -10,11 +10,12 @@ Added new building: Car Garage
 
 -Store 3 cars inside
 
-### FIXED BUGS:
-
-### KNOWN ISSUES:
-
 ### FURTHER FOCUSES:
+
+Building (all) interior font too small and hard to read with colors
+
+Factory upgrades
+
 
 
 ***
