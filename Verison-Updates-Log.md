@@ -1,12 +1,40 @@
+# V.0.53
+
+### ADDED FEATURES:
+
+Changed format of release documentation for easier reading. 
+
+Added new building: Car Garage
+
+-$325,000 unlock cost
+
+-Store 3 cars inside
+
+### FIXED BUGS:
+
+### KNOWN ISSUES:
+
+### FURTHER FOCUSES:
+
+
+***
+
 # V.0.52
 
-## FIXED BUGS:
+### FIXED BUGS:
 
+Bee Sanctuary Interior: Randomize bug speeds
 
-## KNOWN ISSUES:
+### KNOWN ISSUES:
 
+Building interior font too small and hard to read with colors
 
-## FURTHER FOCUSES:
+### FURTHER FOCUSES:
+
+Building (all) interior font too small and hard to read with colors
+
+Factory upgrades
+
 
 ***
 
@@ -314,10 +342,10 @@ VERSION TEMPLATE
 
 # V.X.X
 
-## ADDED FEATURES:
+### ADDED FEATURES:
 
-## FIXED BUGS:
+### FIXED BUGS:
 
-## KNOWN ISSUES:
+### KNOWN ISSUES:
 
-## FURTHER FOCUSES:
+### FURTHER FOCUSES:
