@@ -1,3 +1,19 @@
+# V.0.54
+
+### ADDED FEATURES:
+
+Car Garage Customization-players owned cars can be customized inside the garage to change the color. 
+
+### FURTHER FOCUSES:
+
+Building (all) interior font too small and hard to read with colors
+
+Factory upgrades
+
+Farmers Market add-on
+
+***
+
 # V.0.53
 
 ### ADDED FEATURES:
