@@ -1,3 +1,47 @@
+# V.0.57
+
+### ADDED FEATURES:
+
+NPC Memory
+
+NPC Relationship Status
+
+Police Station TV monitors
+
+### FIXED BUGS:
+
+fuzzyphone UI layout
+
+### FURTHER FOCUSES:
+
+Factory upgrades
+
+Interior font size corrections
+
+# V.0.56
+
+### ADDED FEATURES:
+
+Added fuzzyphone as a feature
+
+### FURTHER FOCUSES:
+
+Factory upgrades
+
+Interior font size corrections
+
+# V.0.55
+
+### ADDED FEATURES:
+
+Farmers Market Added
+
+### FURTHER FOCUSES:
+
+Factory upgrades
+
+Interior font size corrections
+
 # V.0.54
 
 ### ADDED FEATURES:
