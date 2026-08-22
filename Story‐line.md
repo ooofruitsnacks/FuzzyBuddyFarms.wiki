@@ -1,10 +1,12 @@
 # The Lore
 
-The bee's are dying and they need saving fast! The town of Honeyville are deeply worried and have plenty of unused land just outside of the Town Center. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you decide to become the ultimate bee farmer to save all the bees. You buy a small plot of land close to the Town Center and name it "Fuzzy Buddy Farms". You work long days and even long nights, there's no rest but there's a great reward in bee keeping.Along your journey, make sure to look out for unusual characters or items... some of them might even unlock easter eggs ;) Not everyone in Honeyville is nice however, you can find these warnings hidden around the town of Honeyville.
+ The town of Honeyville has long depended on bee's and their honey. The famous bee boom of 2024 is what attracted so many bee farmers to this town in the first place. Only 2 years later and these farmers noticed something isn' right... Farmers were moving away as the honey pot dried up, leaving behind their land plots without replanting new trees or flowers. The bee population steadily declined until one day the people of Honeyville decide to auction off the land plots to boost the bee population. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you decide to become the ultimate bee farmer to save all the bees. You buy a small plot of land close to the Town Center and name it "Fuzzy Buddy Farms". You work long days and even long nights, there's no rest but there's a great reward in bee keeping. Along your journey, make sure to look out for unusual characters or items... some of them might even unlock easter eggs ;) Not everyone in Honeyville is nice however, you can find these warnings hidden around the town of Honeyville. 
+
+Good luck farmer! 
 
 # The Characters
 
-Earl
+Earl 
 
 Dolly
 
