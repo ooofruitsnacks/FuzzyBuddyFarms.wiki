@@ -1,60 +1,71 @@
 # The Lore
 
- The town of Honeyville has long depended on bee's and their honey. The famous bee boom of 2024 is what attracted so many bee farmers to this town in the first place. Only 2 years later and these farmers noticed something isn' right... Farmers were moving away as the honey pot dried up, leaving behind their land plots without replanting new trees or flowers. The bee population steadily declined until one day the people of Honeyville decide to auction off the land plots to boost the bee population. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you decide to become the ultimate bee farmer to save all the bees. You buy a small plot of land close to the Town Center and name it "Fuzzy Buddy Farms". You work long days and even long nights, there's no rest but there's a great reward in bee keeping. Along your journey, make sure to look out for unusual characters or items... some of them might even unlock easter eggs ;) Not everyone in Honeyville is nice however, you can find these warnings hidden around the town of Honeyville. 
+ The town of Honeyville has long depended on bee's and their honey. The famous bee boom of 1910 is what attracted so many bee farmers to this town in the first place. Many many years later and the farmers started to move in search for new land. They left behind their land plots without replanting new trees or flowers, these land plots slowly consumed the entire town. The bee population steadily declined until one day the people of Honeyville decided to auction off the land plots to new farmers in attempt to boost the bee population again. You decide to sell all your personal belongings to the bank, refinance your home and sell your car back to the dealership. With this money, you purchase your first plot of land and you decide to become the ultimate bee farmer to save all the bees. You buy a small plot of land close to the Town Center and name it "Fuzzy Buddy Farms". You work long days and even long nights, there's no rest but there's a great reward in bee keeping.  
 
 Good luck farmer! 
 
 # The Characters
 
-Earl 
+### Earl 
 
-Dolly
+### Dolly
 
-Owen
+### Owen
 
-Patsy
+### Patsy
 
-Cletus
+### Cletus
 
-Loretta
+### Loretta
 
-Bruce
+<img width="142" height="128" alt="Screenshot 2026-08-29 at 6 22 34 PM" src="https://github.com/user-attachments/assets/af56c912-866e-41e3-9e69-881dc02666dc" />
 
-Kanye West
 
-Jay
+### Bruce
 
-Tammy
+<img width="125" height="107" alt="Screenshot 2026-08-29 at 6 22 21 PM" src="https://github.com/user-attachments/assets/02fcf761-f5db-4bb1-a890-543f4fe4dc18" />
 
-Dale
 
-Obama
+### Kanye West
 
-Brent
+### Jay
 
-Chase
+### Tammy
 
-Lisa
+### Dale
 
-Colin
+<img width="126" height="118" alt="Screenshot 2026-08-29 at 6 22 48 PM" src="https://github.com/user-attachments/assets/f99446b5-75e1-4ad1-a010-8a4fa357f7af" />
 
-Randy
+### Obama
 
-Claire
+### Brent
 
-El Sid
+<img width="149" height="126" alt="Screenshot 2026-08-29 at 6 22 58 PM" src="https://github.com/user-attachments/assets/25401507-691f-4abd-ac10-83ff35e81bb7" />
 
-Evan
 
-Bruce Wayne
+### Chase
 
-Lebron
+### Lisa
 
-Obiwan
+### Colin
 
-Young Thug
+### Randy
 
-LeeAnal Messy
+### Claire
+
+### El Sid
+
+### Evan
+
+### Bruce Wayne
+
+### Lebron
+
+### Obiwan
+
+### Young Thug
+
+### LeeAnal Messy
 
 
 # Easter Eggs
