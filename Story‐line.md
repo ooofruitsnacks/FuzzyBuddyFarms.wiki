@@ -8,13 +8,22 @@ Good luck farmer!
 
 ### Earl 
 
+<img width="141" height="123" alt="Screenshot 2026-08-29 at 8 43 55 PM" src="https://github.com/user-attachments/assets/bb2786cf-9767-4e78-a082-392d4e6fb9d8" />
+
+
 ### Dolly
 
 ### Owen
 
+<img width="119" height="117" alt="Screenshot 2026-08-29 at 8 44 09 PM" src="https://github.com/user-attachments/assets/467b09cf-86a1-4ef1-af38-fe64c025bc11" />
+
+
 ### Patsy
 
 ### Cletus
+
+<img width="110" height="115" alt="Screenshot 2026-08-29 at 8 45 51 PM" src="https://github.com/user-attachments/assets/353e3950-f6ea-474c-a90d-b223a5b5d600" />
+
 
 ### Loretta
 
@@ -30,13 +39,22 @@ Good luck farmer!
 
 ### Jay
 
+<img width="131" height="125" alt="Screenshot 2026-08-29 at 8 44 28 PM" src="https://github.com/user-attachments/assets/e5a62360-cf8f-4486-ac4a-36f11d31abb2" />
+
+
 ### Tammy
+
+<img width="127" height="122" alt="Screenshot 2026-08-29 at 8 44 38 PM" src="https://github.com/user-attachments/assets/1e05f7ea-4a99-4be5-b18c-06bb9dfcc1d6" />
+
 
 ### Dale
 
 <img width="126" height="118" alt="Screenshot 2026-08-29 at 6 22 48 PM" src="https://github.com/user-attachments/assets/f99446b5-75e1-4ad1-a010-8a4fa357f7af" />
 
 ### Obama
+
+<img width="132" height="138" alt="Screenshot 2026-08-29 at 8 43 13 PM" src="https://github.com/user-attachments/assets/a9632dda-4696-45f7-9a59-192d2c953796" />
+
 
 ### Brent
 
@@ -49,23 +67,41 @@ Good luck farmer!
 
 ### Colin
 
+<img width="136" height="111" alt="Screenshot 2026-08-29 at 8 44 53 PM" src="https://github.com/user-attachments/assets/f3b6b58c-c44e-4b8d-b0a0-22878f3474fa" />
+
+
 ### Randy
 
 ### Claire
 
 ### El Sid
 
+<img width="138" height="122" alt="Screenshot 2026-08-29 at 8 44 18 PM" src="https://github.com/user-attachments/assets/94623f5e-b444-445a-891c-839218667972" />
+
+
 ### Evan
 
+<img width="129" height="113" alt="Screenshot 2026-08-29 at 8 45 04 PM" src="https://github.com/user-attachments/assets/bbc61d01-b92d-43a7-b022-98c24625b57d" />
+
+
 ### Bruce Wayne
+
+<img width="218" height="142" alt="Screenshot 2026-08-29 at 8 46 00 PM" src="https://github.com/user-attachments/assets/1948cf84-e8ec-426d-8fa0-af023b407435" />
+
 
 ### Lebron
 
 ### Obiwan
 
+<img width="151" height="120" alt="Screenshot 2026-08-29 at 8 46 47 PM" src="https://github.com/user-attachments/assets/ca45f7e6-d401-4c0d-93c6-1c456ad00e72" />
+
+
 ### Young Thug
 
 ### LeeAnal Messy
+
+<img width="468" height="338" alt="Screenshot 2026-08-29 at 8 45 28 PM" src="https://github.com/user-attachments/assets/2348aea7-1cd1-48e6-aae2-7973d8ed2319" />
+
 
 
 # Easter Eggs
