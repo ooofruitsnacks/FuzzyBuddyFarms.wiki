@@ -1,24 +1,27 @@
 # Welcome to the FuzzyBuddyFarms wiki!
 
-Use the sections to navigate the Wiki to find what you're looking for. I will try my best to document everything in the game so this can be used as a manual. Please read all the different sections to find what you need, there is a complete guide to the game with a full storyline to follow along. Let me know if I've missed anything by submitting a report!  
+__Use these sections to navigate the Wiki:__
 
-### 100% Challenge
+I will try my best to document everything in the game so this can be used as a manual. Please read all the different sections to find what you need, there is a complete guide to the game with a full storyline to follow along. Let me know if I've missed anything by submitting a report!  
 
-When players reach 100% in achievements, please send a screenshot of your achievements tab and stats tab IN GAME to my email address and I will install a bee hive IRL somewhere nearby so real bee's can enjoy a new home :) 
+## 100% Challenge
 
-No payment needed. My email is 467487@pm.me.
+The 100% challenge can be completed by any player and no cost is necessary to join or complete. Once all ```achievements``` have been completed in game, send a screenshot of your ```achievements``` and ```stats``` tabs to the email address below. You can toggle the ```achievements``` tab with the ```[2]``` button and the ```stats``` tab with the ```[F4]``` button.
+
+```SUBJECT: Fuzzy Buddy Farms - 100% Challenge Completed```
+
+```EMAIL: 467487@PM.ME```
 
 ***
 
 Written in Odin for all machines :) It doesn't matter your hardware or OS!
 
-FuzzyBuddyFarms has been optimized to the fullest so you don't have to worry about OS overhead or not being able to play the game in another 10 years. I've designed the game from the beginning with the thought in mind to be able to run this game on ANY hardware from the past 2 decades. It doesn't matter how much RAM you got, you can run it! 
+This is a personal passion project of mine and I want everyone to enjoy it. You don't need 32GB of RAM with a shit ton of money dumped into a computer to play this game. You can play offline if you want, you can play with friends if you want, you can even edit the source code yourself to create your own "mods" into the game if you want. It doesn't matter! I personally love Raspberry Pi projects and I want this game to be supported on their hardware so I've tried my best to optimize the game to run on their hardware/software as well! I've gotten the game to run on a Pi 400 but I want to eventually get it running on a Zero 2W. Check the table below for a basic overview of what is supported. 
 
-Check out the table below for some dog shit examples! (no offense if you run this hardware)
 
 | Parts | Minimum | Recommended |
 | ----- | ------- | ----------- |
 | CPU | Dual core x64 @ 1.5GHZ+ (core 2 duo, celeron, phenom II)  | Dual core+ @ 2.5GHz (i3/Ryzen 3) |
-| GPU | OpenGL 3.3 support (anything from within the past 20 years lol) | Intel UHD, AMD Vega, it doesn't matter |
+| GPU | OpenGL 3.3 support  | Intel UHD, AMD Vega, it doesn't matter |
 | RAM | 2GB for OS overhead | 4-8GB for OS overhead |
 
