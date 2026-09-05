@@ -25,3 +25,7 @@ This is a personal passion project of mine and I want everyone to enjoy it. You 
 | GPU | OpenGL 3.3 support  | Intel UHD, AMD Vega, it doesn't matter |
 | RAM | 2GB for OS overhead | 4-8GB for OS overhead |
 
+>[!WARNING]
+>LOWER PERFORMING ARM DEVICES LIKE THE ZERO 2W ARE NOT ABLE TO RUN THE GAME AS THEY DO NOT SUPPORT OPENGL 3.3, YOU MUST BUILD AND TARGET TOWARDS ```GRAPHICS_API_OPENGL_21 or _ES2``` AS THIS IS BOTH SUPPORTED BY THE ARM ARCHITECTURE AND RAYLIB.
+
+
