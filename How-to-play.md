@@ -167,7 +167,11 @@ Playable from the FuzzyPhone anywhere in the world. Easy to start, brutal to mas
 
 Use the **Right Shift** button to "jump", use the **backspace** to go back to the home screen.
 
-### Lightning Bugs
+## Fun Things to do
+
+### Catch Lightning Bugs
+
+__Lightning Bugs__
 
 Catch **10** lightning bugs with The **Bee Net** ($5,000 from the market) to unlock the **Lightning Bug Lantern** (press **9**) which brightens your character at night. It can also be used to capture **wild bee swarms** for free honey bonuses. 
 
@@ -202,10 +206,6 @@ Do you get lonely? Add a friend to follow you around!
 
 Press **5** to open the animal buddy selection menu
 
-### Friendship
-
-Every resident tracks a relationship level: **Stranger → Neighbor → Friend → BFF → Homie.** Talking, trading, and playing raises your relationship with that NPC. Use **Find My Friends** on the phone to locate NPC's once you've become their homie. This is a great way to track the highest paying NPC!
-
 ### The Bee Sanctuary
 
 Donate to the bee sanctuary to support a great cause. Every donation will spawn a real in game bee that you can watch fly around the bee sanctuary!
@@ -239,6 +239,14 @@ Press **2** in game or scroll to the app on the FuzzyPhone to track them.
 Press **F5** to save or load. Save before you close the game — and save before winter, in case a tax bill catches you short ;)
 
 Happy farming! 🍯🐝
+
+___
+
+## NPC's
+
+### Friendship
+
+Every resident tracks a relationship level: **Stranger → Neighbor → Friend → BFF → Homie.** Talking, trading, and playing raises your relationship with that NPC. Use **Find My Friends** on the phone to locate NPC's once you've become their homie. This is a great way to track the highest paying NPC!
 
 ___
 
