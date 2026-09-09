@@ -191,7 +191,7 @@ The Large Ground Box is the efficiency pick — double a small box's capacity an
 
 ---
 
-## Growing Your Farm 🏡
+## Growing Your Farm 
 
 ### Land Plots
 
@@ -222,7 +222,7 @@ It runs a 2.5× conversion ratio inside the factory so you can collect honey fro
 
 ---
 
-## Things To Do Besides Farming ⚽
+## Things To Do Besides Farming 
 
 Honeyville isn't a spreadsheet. When it's raining and your hives are idle, go do something fun! That's why I spent so many painful hours getting everything working. 
 
