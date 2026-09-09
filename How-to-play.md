@@ -1,8 +1,6 @@
-# How to Play 🐝
+# Welcome to Honeyville! 
 
-Welcome to Honeyville! 
-
-Use this Wiki section to learn how to play the game or to find out new tips and tricks!
+Use this Wiki section to learn how to play the game or to find out new tips and tricks! You can use the tabs on the right hand side to navigate through each section, if there is any info missing just let me know and I can include it with the next update! 
 
 ---
 
@@ -18,7 +16,7 @@ Don't wander off yet. You still need to do a few things to get started!
 | 4 | Return to your plot, press **F** to plant each flower |
 | 5 | Find an NPC and sell your first honey |
 
-That leaves you around $1,100 in reserve. Resist the urge to spend it — read the **Know Your Buyers** section below first, because *who* you sell your honey to matters! 
+That leaves you around $1,100 in reserve. Resist the urge to spend it! Read the **Know Your Buyers** section below first because who you sell your honey to matters! 
 
 > [!TIP]
 > Flower seeds are one of the best items in the game. Each one permanently raises that plot's honey production. **Property tax is due at the end of every day.** Plots cost **$25,000** and homes cost **$50,000** per cycle. Don't get too greedy at the start, start off slow. 
