@@ -44,7 +44,7 @@ Residents run their own inventories. Earl for example, sells Honeycomb Waffles a
 
 Your honey output is a base rate multiplied by stacking factors. Understanding this is what separates a hobby honey farm from a dominate honey empire.
 
-### Season — Production vs. Value
+### Seasonal
 
 Here's the most important mechanic in the game and it's easy to miss: **production and value move in opposite directions.** You can strategize a few ways, for example stacking up when production rate is at it's highest and selling later when the production rate slows down, but the value jumps so you'll get paid more! 
 
